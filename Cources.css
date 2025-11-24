@@ -1,0 +1,131 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    border-color: #4CAF50;
+   }
+header:hover{
+    transform: scale(1.02);
+     transition: transform 0.8s ease, background-color 0.8s ease, border-color 0.8s ease;
+    cursor: pointer;
+    background-color: rgb(202, 121, 121);
+    border-color: aquamarine;
+}
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;  
+}
+nav ul li a:hover { 
+    text-decoration: underline;
+    color: goldenrod;
+}
+h1 {
+    font-size: 36px;
+    text-align: center;
+    color: #050505;
+    background-color: #d4aa7a;
+    border-radius: 30px;
+    padding: 10px;
+    margin: 12px;
+}
+h1:hover {
+    transform: translateY(-10px); 
+    transition: 0.8s;
+    background-color: #47dd79;
+    color: white;
+}
+h2{
+    text-align: center;
+    color: #070707;
+    background-color: #d4aa7a;
+    border-radius: 30px;
+    padding: 10px;
+    margin: 12px;
+    font-size: 28px;
+}
+h2:hover {
+    transform: translateY(-10px); 
+    transition: 0.8s;
+    background-color: #47dd79;
+    color: white;
+}
+em {
+    font-style: normal;
+}   
+img {
+    border-radius: 8px;
+    border-radius: 88px 88px 0px 0px;
+    border-color: chocolate;
+    transition: transform 1.08s ease, border-color 1.08s ease;
+}
+img:hover {
+    transform: scale(1.04);
+    border-color: aqua;
+}
+    div{ 
+    margin-bottom: 20px;
+    background-color: #d4aa7a;
+    padding: 20px;
+    border-radius: 10px;
+    transition: transform 0.5s ease, box-shadow 0.5s ease; 
+    margin: 12px;
+    text-align: center;
+}
+div:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2); 
+    background-color: #47dd79;
+    color: white;
+       
+}
+main {
+    padding: 20px;
+    min-height: 40px;
+}
+footer {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+        width: 100%;    
+    bottom: 0;
+}
+footer:hover {
+    transform: scale(1.02);
+    transition: 0.8s;
+    background-color: rgb(202, 121, 121);
+    border-color: aquamarine;
+    color: whitesmoke;
+}
+@media (min-width:1200px) {
+     nav ul li , main, footer, header {
+        display: block;
+        margin: 10px 0;
+    }
+}
+@media (max-width:600px) {
+      nav ul li , main, footer, header  {
+        display: block;
+        margin: 10px 0;
+    }
+}

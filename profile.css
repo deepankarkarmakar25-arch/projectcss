@@ -1,0 +1,120 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+.ok{
+    text-align: center;
+       font-size: 14px;
+    color: #555;
+    margin-top: -10px;
+    background-color: #d4aa7a;
+}
+.ok :hover{
+    transform: scale(1.02);
+    transition: 0.8s;
+    color: goldenrod;
+
+}
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    border-color: #4CAF50;
+}
+header :hover{
+    transform: scale(1.02);
+    transition: 0.8s;
+    cursor: pointer;
+    background-color: rgb(202, 121, 121);
+   
+}
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;  
+}
+nav ul li a:hover { 
+    text-decoration: underline;
+    color: goldenrod;
+}
+h1 {
+    font-size: 36px;
+}
+h2 {
+    font-size: 28px;
+}
+em {
+    font-style: normal;
+}   
+img {
+    border-radius: 8px;
+    border-radius: 88px 88px 0px 0px;
+    border-color: chocolate;
+}
+img:hover {
+    transform: scale(1.04);
+    transition: 1.08s;
+    border-color: aqua;
+}
+
+main {
+    padding: 20px;
+    min-height: 40px;
+}
+    section {
+    margin-bottom: 20px;
+    background-color: #d4aa7a;
+    padding: 20px;
+    border-radius: 10px;
+    
+}
+
+section:hover {
+    transform: translateY(-10px); 
+    transition: transform 0.5s ease, box-shadow 0.5s ease; 
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2); 
+    background-color: #47dd79;
+    color: white;
+}
+footer {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    width: 100%;    
+    bottom: 0;
+}
+footer:hover {
+    transform: scale(1.02);
+    transition: 0.8s;
+    background-color: rgb(202, 121, 121);
+    border-color: aquamarine;
+    color: whitesmoke;
+}
+@media (min-width:1200px) {
+     nav ul li , .ok, main, footer, header {
+        display: block;
+        margin: 10px 0;
+    }
+}
+@media (max-width:600px) {
+      nav ul li , .ok , main, footer, header  {
+        display: block;
+        margin: 10px 0;
+    }
+}
